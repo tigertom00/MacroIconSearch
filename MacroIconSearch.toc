@@ -1,0 +1,8 @@
+## Interface: 16001
+## Title: MacroIconSearch
+## Notes: Adds an icon ID box and an icon search (icon names, your spells and items) beside the macro icon picker.
+## Author: Silzie
+## Version: 1.0.0
+
+IconNames.lua
+MacroIconSearch.lua
