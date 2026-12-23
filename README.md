@@ -16,9 +16,12 @@ A World of Warcraft: Forever addon that adds an **Icon Search** panel beside the
 
 The addon only sets the selected icon in Blizzard's macro popup. Blizzard's own **Okay** button saves the macro.
 
-## Install
+## Installation
 
-Copy the `MacroIconSearch` folder into `World of Warcraft/_forever_/Interface/AddOns/`. The `tools` folder isn't needed in game.
+- **With [WowUp](https://wowup.io):** choose **Get Addons**, then **Install from URL**, and paste `https://github.com/tigertom00/MacroIconSearch`. WowUp then keeps it up to date.
+- **By hand:** download the zip of the [latest release](https://github.com/tigertom00/MacroIconSearch/releases/latest) and unpack it in `World of Warcraft/_forever_/Interface/AddOns/`.
+
+Restart the game if it's running, as it only finds new addons when it starts.
 
 ## Icon name data
 
